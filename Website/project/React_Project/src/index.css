@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme{
+    --color-primary:#27B4F5;
+    --color-secondary:#E6A704;
+}
+
+@layer components {
+    .container{
+         @apply max-w-6xl mx-auto;
+    }
+    .btn{
+        @apply bg-secondary hover:bg-secondary/60 px-5 py-2 capitalize text-white rounded-md duration-500;
+    }
+    .icon{
+        @apply hover:text-secondary/60 px-2 py-2 capitalize duration-500 text-2xl;
+    }
+}
+
+.image-card:hover{
+  transform:translateY(-24px);
+}
+.image-card:hover ~ .image-card{
+   transform: translateY(60px);
+}
+
+
+@keyframes scrollLeft{
+    0%{
+        transform: translateX(0%);
+    }
+    100%{
+        transform: translateX(-50%);
+    }
+}
+
+.animate-scroll {
+    animation:scrollLeft 3s linear infinite;
+}
+

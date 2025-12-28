@@ -1,0 +1,17 @@
+export{default as logo} from "./assets/image/logo.jpg";
+export{default as Building} from "./assets/image/Building.jpg";
+export{default as dance} from "./assets/image/dance.jpg";
+export{default as Dancing} from "./assets/image/Dancing.jpg";
+export{default as photo1} from "./assets/image/photo1.jpg";
+export{default as Tour} from "./assets/image/Tour.jpg";
+export{default as photo} from "./assets/image/photo.jpg";
+export{default as Meeting} from "./assets/image/Meeting.jpg";
+export {default as principal1} from "./assets/image/principal1.jpg";
+export {default as accountain} from "./assets/image/accountain.jpg";
+export {default as chairman} from "./assets/image/chairman.jpg";
+export {default as viceprinciple} from "./assets/image/viceprincipal.jpg";
+export{default as computerlab} from "./assets/image/computerlab.jpg";
+export{default as firstaid} from "./assets/image/firstaid.jpg";
+export{default as skillteacher} from "./assets/image/skillteacher.png";
+export {default as transportation} from "./assets/image/transportation.jpg";
+export{default as library} from "./assets/image/library.jpg";
